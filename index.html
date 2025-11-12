@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graduation Invitation</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        /* 🎉 Celebration Background */
+        .celebration {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('Ben3.jpeg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.3;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* 📦 Main Container */
+        .container {
+            position: relative;
+            z-index: 2;
+            background: rgba(151, 247, 247, 0.08);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 900px;
+            width: 90%;
+            margin: 60px auto;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 🖼️ Image Styling */
+        .image-container img {
+            width: 100%;
+            max-width: 280px;
+            border-radius: 20px;
+            border: 3px solid #fff;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .image-container img:hover {
+            transform: scale(1.05);
+        }
+
+        /* ✍️ Text Styling */
+        .text-container {
+            flex: 1;
+            text-align: left;
+        }
+
+        .text-container h1 {
+            font-size: 2.4rem;
+            color: #f8ca11;
+            margin-bottom: 10px;
+        }
+
+        .text-container p {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .date {
+            font-size: 1.1rem;
+            color: #ffd700;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .quote {
+            font-style: italic;
+            font-size: 1.05rem;
+            color: #fff;
+        }
+        .attach{
+            font-style: normal;
+            font-size: 1.05rem;
+            color:#f3c018
+        }
+
+        /* ✅ Responsive Adjustments */
+        @media (max-width: 1024px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+                gap: 25px;
+            }
+
+            .text-container {
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                gap: 20px;
+            }
+
+            .text-container h1 {
+                font-size: 2rem;
+            }
+
+            .text-container p {
+                font-size: 1rem;
+            }
+
+            .image-container img {
+                max-width: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 15px;
+                flex-direction: column;
+                gap: 15px;
+                margin: 40px auto;
+            }
+
+            .text-container h1 {
+                font-size: 1.6rem;
+            }
+
+            .text-container p {
+                font-size: 0.95rem;
+            }
+
+            .image-container img {
+                max-width: 180px;
+            }
+        }
+
+        /* 🌟 Extra padding at bottom for scrolling */
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            color: #f7f1f1;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 🎊 Background Animation -->
+    <div class="celebration"></div>
+
+    <div class="container">
+        <div class="image-container">
+            <img src="Ben2.jpeg" alt="Graduate Photo">
+        </div>
+
+        <div class="text-container">
+            <h1>🎓 My Graduation Celebration 🎓</h1>
+            <p>
+                I’m thrilled to invite you to my graduation ceremony as a proud Computer Science graduate!
+                Join me as we celebrate this milestone filled with joy, gratitude, and new beginnings.
+            </p>
+            <div class="date">📅 Date: 6th December, 2025 | ⏰ Time: 9:00 AM</div>
+            <div class="quote">“Every good and perfect gift comes from above — today, I celebrate God’s faithfulness.”</div>
+        </br>
+            <div class="attach">We won this achievement together and your presence will be of great honor. Thank you and see you there...</div>
+        </div>
+    </div>
+
+    <footer>The Works of a Faithful God</footer>
+
+</body>
+
+</html>
